@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "title": "Urban Income Gap Dataset",
+    "source": "World Bank, OECD, National Statistical Offices",
+    "last_updated": "2025-01-15"
+  },
+  "city_data": [
+    {
+      "city": "New York-Newark",
+      "country": "USA",
+      "p90_p10_ratio": 11.2,
+      "gini_index": 0.52,
+      "median_income_usd": 82450,
+      "top_10_percent_share": 52,
+      "bottom_50_percent_share": 12,
+      "population_millions": 19.8
+    },
+    {
+      "city": "Los Angeles",
+      "country": "USA",
+      "p90_p10_ratio": 10.8,
+      "gini_index": 0.50,
+      "median_income_usd": 76200,
+      "top_10_percent_share": 48,
+      "bottom_50_percent_share": 14,
+      "population_millions": 13.2
+    },
+    {
+      "city": "Chicago",
+      "country": "USA",
+      "p90_p10_ratio": 9.5,
+      "gini_index": 0.47,
+      "median_income_usd": 71550,
+      "top_10_percent_share": 45,
+      "bottom_50_percent_share": 15,
+      "population_millions": 9.5
+    },
+    {
+      "city": "London",
+      "country": "UK",
+      "p90_p10_ratio": 12.1,
+      "gini_index": 0.54,
+      "median_income_usd": 57200,
+      "top_10_percent_share": 54,
+      "bottom_50_percent_share": 11,
+      "population_millions": 9.4
+    },
+    {
+      "city": "Tokyo",
+      "country": "Japan",
+      "p90_p10_ratio": 8.7,
+      "gini_index": 0.44,
+      "median_income_usd": 38500,
+      "top_10_percent_share": 41,
+      "bottom_50_percent_share": 18,
+      "population_millions": 37.4
+    },
+    {
+      "city": "Paris",
+      "country": "France",
+      "p90_p10_ratio": 9.8,
+      "gini_index": 0.48,
+      "median_income_usd": 45800,
+      "top_10_percent_share": 46,
+      "bottom_50_percent_share": 14,
+      "population_millions": 11.2
+    },
+    {
+      "city": "Mexico City",
+      "country": "Mexico",
+      "p90_p10_ratio": 14.5,
+      "gini_index": 0.58,
+      "median_income_usd": 12400,
+      "top_10_percent_share": 58,
+      "bottom_50_percent_share": 9,
+      "population_millions": 21.8
+    }
+  ],
+  "trends": {
+    "global_urban_gini": [
+      {"year": 2010, "value": 0.46},
+      {"year": 2012, "value": 0.47},
+      {"year": 2014, "value": 0.48},
+      {"year": 2016, "value": 0.49},
+      {"year": 2018, "value": 0.50},
+      {"year": 2020, "value": 0.51},
+      {"year": 2022, "value": 0.52},
+      {"year": 2024, "value": 0.53}
+    ]
+  }
+}

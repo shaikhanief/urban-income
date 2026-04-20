@@ -1,0 +1,638 @@
+/* ============================================
+   BLACK & GOLD THEME - URBAN INCOME GAP
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1, h2, h3, h4 {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.gold {
+    color: #d4af37;
+}
+
+.white {
+    color: #ffffff;
+}
+
+/* ===== HEADER & NAVIGATION ===== */
+header {
+    background: #000000;
+    border-bottom: 1px solid #d4af37;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 16px 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo a {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.logo .gold {
+    background: linear-gradient(135deg, #d4af37, #f0d860);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: #dddddd;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+    padding: 8px 0;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: #d4af37;
+    border-bottom: 2px solid #d4af37;
+}
+
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #d4af37;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1f1a0c 100%);
+    padding: 100px 0;
+    text-align: center;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 32px;
+    color: #b0b0b0;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    font-size: 1rem;
+}
+
+.btn-gold {
+    background: #d4af37;
+    color: #000000;
+}
+
+.btn-gold:hover {
+    background: #b4942f;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn-outline {
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: #d4af37;
+    color: #000000;
+}
+
+.btn-gold-large {
+    background: #d4af37;
+    color: #000;
+    padding: 14px 38px;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===== STATS SECTION ===== */
+.stats-preview,
+.featured-issues,
+.cta-section {
+    padding: 70px 0;
+}
+
+.section-title h2 {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.title-underline {
+    width: 80px;
+    height: 3px;
+    background: #d4af37;
+    margin: 0 auto 40px auto;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+}
+
+.stat-card {
+    background: #111111;
+    padding: 32px 20px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #2a2a2a;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    border-color: #d4af37;
+    transform: translateY(-5px);
+}
+
+.gold-icon {
+    color: #d4af37;
+    margin-bottom: 18px;
+}
+
+.stat-number {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: #d4af37;
+    margin: 10px 0;
+}
+
+/* ===== ISSUES SECTION ===== */
+.issues-flex {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.issue-item {
+    background: #0f0f0f;
+    padding: 32px;
+    border-radius: 24px;
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.issue-item:hover {
+    transform: translateY(-5px);
+    border: 1px solid #d4af37;
+}
+
+.icon-circle {
+    background: #1e1a0c;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 2rem;
+    color: #d4af37;
+}
+
+/* ===== CTA SECTION ===== */
+.cta-section {
+    background: #0c0c0c;
+    text-align: center;
+    border-top: 1px solid #d4af37;
+    border-bottom: 1px solid #d4af37;
+}
+
+.cta-section h2 {
+    font-size: 2rem;
+    margin-bottom: 16px;
+}
+
+.cta-section p {
+    margin-bottom: 32px;
+    color: #aaa;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #020202;
+    padding: 48px 0 20px;
+    border-top: 1px solid #d4af37;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+    justify-content: space-between;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    color: #d4af37;
+    margin-bottom: 16px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li a {
+    color: #aaaaaa;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.footer-col ul li a:hover {
+    color: #d4af37;
+}
+
+.social-icons a {
+    color: #d4af37;
+    margin-right: 15px;
+    font-size: 1.2rem;
+    transition: 0.2s;
+}
+
+.social-icons a:hover {
+    opacity: 0.7;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+/* ===== PAGE HEADER (inner pages) ===== */
+.page-header {
+    background: #000000;
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 1px solid #d4af37;
+}
+
+.page-header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+}
+
+.page-header p {
+    color: #aaa;
+    font-size: 1.1rem;
+}
+
+/* ===== ABOUT PAGE ===== */
+.about-mission {
+    padding: 70px 0;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.mission-text h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #d4af37;
+}
+
+.mission-text p {
+    margin-bottom: 20px;
+}
+
+.highlight-box {
+    background: #1a1a1a;
+    padding: 20px;
+    border-left: 4px solid #d4af37;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.mission-image img {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #d4af37;
+}
+
+.team-values {
+    padding: 60px 0;
+    background: #0a0a0a;
+}
+
+.values-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.value-card {
+    background: #111;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #2a2a2a;
+}
+
+.value-card i {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+.value-card h3 {
+    margin-bottom: 12px;
+}
+
+/* ===== DATA PAGE ===== */
+.data-visualization {
+    padding: 60px 0;
+}
+
+.chart-card {
+    background: #111;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    border: 1px solid #2a2a2a;
+}
+
+.chart-card h3 {
+    margin-bottom: 20px;
+    color: #d4af37;
+}
+
+canvas {
+    max-height: 400px;
+    width: 100%;
+}
+
+.data-insight {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 4px solid #d4af37;
+}
+
+.data-table-section {
+    padding: 60px 0;
+}
+
+.data-table-section h2 {
+    margin-bottom: 30px;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #111;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.data-table th,
+.data-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.data-table th {
+    background: #d4af37;
+    color: #000;
+    font-weight: 600;
+}
+
+.data-table tr:hover {
+    background: #1a1a1a;
+}
+
+.source-note {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+/* ===== FACTORS PAGE ===== */
+.factors-grid-section {
+    padding: 60px 0;
+}
+
+.factor-card {
+    display: flex;
+    gap: 25px;
+    background: #111;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    border: 1px solid #2a2a2a;
+    transition: 0.3s;
+}
+
+.factor-card:hover {
+    border-color: #d4af37;
+}
+
+.factor-icon i {
+    font-size: 2.5rem;
+    color: #d4af37;
+}
+
+.factor-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #d4af37;
+}
+
+.quote-block {
+    background: #0a0a0a;
+    padding: 60px 0;
+    text-align: center;
+    border-top: 1px solid #d4af37;
+    border-bottom: 1px solid #d4af37;
+}
+
+.quote-block blockquote {
+    font-size: 1.5rem;
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    color: #ddd;
+}
+
+/* ===== SOLUTIONS PAGE ===== */
+.solutions-list {
+    padding: 60px 0;
+}
+
+.solution-item {
+    display: flex;
+    gap: 30px;
+    background: #111;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    border: 1px solid #2a2a2a;
+}
+
+.solution-number {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #d4af37;
+    opacity: 0.5;
+    line-height: 1;
+}
+
+.solution-item h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #d4af37;
+}
+
+.callout-action {
+    text-align: center;
+    padding: 60px 0;
+    background: linear-gradient(135deg, #0a0a0a, #1a1508);
+}
+
+.callout-action h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* ===== CONTACT PAGE ===== */
+.contact-form-section {
+    padding: 60px 0;
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+}
+
+.contact-info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #d4af37;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-info i {
+    width: 30px;
+}
+
+.social-links a {
+    color: #d4af37;
+    font-size: 1.5rem;
+    margin-right: 20px;
+    transition: 0.2s;
+}
+
+.contact-form {
+    background: #111;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #2a2a2a;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    color: #fff;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #d4af37;
+}
